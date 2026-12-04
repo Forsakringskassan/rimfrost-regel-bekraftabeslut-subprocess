@@ -2,6 +2,12 @@
 
 Changelog of rimfrost-regel-bekraftabeslut-subprocess.
 
+## 1.2.1 (2026-12-04)
+
+### Bug Fixes
+
+-  Bump dependencies ([74b86](https://github.com/Forsakringskassan/rimfrost-regel-bekraftabeslut-subprocess/commit/74b86e809c85de2) Lars Persson)  
+
 ## 1.2.0 (2026-11-27)
 
 ### Features
