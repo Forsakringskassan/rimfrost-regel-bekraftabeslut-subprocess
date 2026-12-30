@@ -2,6 +2,15 @@
 
 Changelog of rimfrost-regel-bekraftabeslut-subprocess.
 
+## 1.3.0 (2026-12-29)
+
+### Features
+
+-  lägg till dep-check workflow för interna beroenden ([882c8](https://github.com/Forsakringskassan/rimfrost-regel-bekraftabeslut-subprocess/commit/882c8c2c6dacc85) Ulf Slunga)  
+
+### Dependency updates
+
+- update forsakringskassan/.github digest to 28e041c ([16b45](https://github.com/Forsakringskassan/rimfrost-regel-bekraftabeslut-subprocess/commit/16b450d0d776ab4) renovate[bot])  
 ## 1.2.1 (2026-12-04)
 
 ### Bug Fixes
