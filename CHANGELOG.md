@@ -2,6 +2,12 @@
 
 Changelog of rimfrost-regel-bekraftabeslut-subprocess.
 
+## 1.3.1 (2026-12-30)
+
+### Bug Fixes
+
+-  bump rimfrost-framework-process to 2.3.0 ([684ae](https://github.com/Forsakringskassan/rimfrost-regel-bekraftabeslut-subprocess/commit/684ae2b40a809d3) Ulf Slunga)  
+
 ## 1.3.0 (2026-12-29)
 
 ### Features
